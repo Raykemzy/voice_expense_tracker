@@ -1,0 +1,52 @@
+name: voice_expense_tracker
+description: "Voice-first expense tracker"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Local DB
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Network / Remote
+  supabase_flutter: ^2.9.0
+  connectivity_plus: ^6.1.4
+
+  # Audio recording
+  record: ^6.2.0
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  permission_handler: ^11.4.0
+  google_fonts: ^6.2.1
+  flutter_dotenv: ^5.2.1
+  http: ^1.2.1
+
+  # PDF
+  pdf: ^3.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.6.3
+  build_runner: ^2.4.14
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env

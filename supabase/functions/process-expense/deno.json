@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window", "deno.ns"],
+    "strict": true
+  },
+  "tasks": {
+    "dev": "deno run --watch --allow-net --allow-env index.ts"
+  }
+}

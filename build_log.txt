@@ -1,0 +1,43 @@
+Building com.voicetrack.voiceExpenseTracker for simulator (ios)...
+Running Xcode build...                                          
+Xcode build done.                                           16.0s
+Failed to build iOS app
+Error output from Xcode build:
+↳
+    2026-04-14 00:01:29.448 xcodebuild[25196:433295]  DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+    2026-04-14 00:01:29.586 xcodebuild[25196:433280] [MT] DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+    ** BUILD FAILED **
+
+
+Xcode's output:
+↳
+    Writing result bundle at path:
+    	/var/folders/3p/cpb6wn9j7tn7jhn57ny6f7t80000gn/T/flutter_tools.ZhG1IQ/flutter_ios_build_temp_dirde5RO8/temporary_xcresult_bundle
+
+    ../../../.pub-cache/hosted/pub.dev/record_linux-0.7.2/lib/record_linux.dart:12:7: Error: The non-abstract class 'RecordLinux' is missing implementations for these members:
+     - RecordMethodChannelPlatformInterface.startStream
+    Try to either
+     - provide an implementation,
+     - inherit an implementation from a superclass or mixin,
+     - mark the class as abstract, or
+     - provide a 'noSuchMethod' implementation.
+    class RecordLinux extends RecordPlatform {
+          ^^^^^^^^^^^
+    ../../../.pub-cache/hosted/pub.dev/record_platform_interface-1.5.0/lib/src/record_platform_interface.dart:46:29: Context: 'RecordMethodChannelPlatformInterface.startStream' is defined here.
+      Future<Stream<Uint8List>> startStream(String recorderId, RecordConfig config);
+                                ^^^^^^^^^^^
+    ../../../.pub-cache/hosted/pub.dev/record_linux-0.7.2/lib/record_linux.dart:36:16: Error: The method 'RecordLinux.hasPermission' has fewer named arguments than those of overridden method 'RecordMethodChannelPlatformInterface.hasPermission'.
+      Future<bool> hasPermission(String recorderId) {
+                   ^
+    ../../../.pub-cache/hosted/pub.dev/record_platform_interface-1.5.0/lib/src/record_platform_interface.dart:74:16: Context: This is the overridden method ('hasPermission').
+      Future<bool> hasPermission(String recorderId, {bool request = true});
+                   ^
+    Target kernel_snapshot_program failed: Exception
+    Failed to package /Users/bigray/Dev/Flutter_projects/voice_expense_tracker.
+    Command PhaseScriptExecution failed with a nonzero exit code
+    /Users/bigray/Dev/Flutter_projects/voice_expense_tracker/ios/Pods/Pods.xcodeproj: warning: The iOS Simulator deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 9.0, but the range of supported deployment target versions is 12.0 to 18.0.99. (in target 'permission_handler_apple-permission_handler_apple_privacy' from project 'Pods')
+    /Users/bigray/Dev/Flutter_projects/voice_expense_tracker/ios/Pods/Pods.xcodeproj: warning: The iOS Simulator deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 11.0, but the range of supported deployment target versions is 12.0 to 18.0.99. (in target 'record_darwin-record_darwin_privacy' from project 'Pods')
+    note: Run script build phase 'Run Script' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Runner' from project 'Runner')
+    note: Run script build phase 'Thin Binary' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Runner' from project 'Runner')
+
+Encountered error while building for simulator.
